@@ -39,7 +39,7 @@ const CartSlice = createSlice({
       );
     },
 
-    // Decrement items from Cart
+    // Decrement items from 
     decrementQty: (state, action) => {
       state.cart = state.cart.map((item) =>
         item.id === action.payload.id
